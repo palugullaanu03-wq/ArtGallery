@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | ArtGallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">ArtGallery</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact-section">
+
+    <h1 class="section-title">Get in Touch</h1>
+
+    <div class="contact-container">
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <form onsubmit="return validateForm()">
+
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                <label>Inquiry Type</label>
+                <select id="inquiry">
+                    <option>General Inquiry</option>
+                    <option>Artwork Purchase</option>
+                    <option>Private Collection Viewing</option>
+                    <option>Partnership Request</option>
+                </select>
+
+                <label>Subject</label>
+                <input type="text" id="subject" placeholder="Subject">
+
+                <label>Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h3>Corporate Office</h3>
+            <p>ArtGallery Pvt. Ltd.</p>
+            <p>MG Road, Bangalore, India</p>
+            <p>Email: support@artgallery.com</p>
+            <p>Phone: +91 98765 43210</p>
+
+            <h3>Business Hours</h3>
+            <p>Monday – Friday: 9:00 AM – 6:00 PM</p>
+            <p>Saturday: 10:00 AM – 4:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025 ArtGallery Pvt. Ltd. All Rights Reserved.</p>
+        <p>Designed & Developed by Anu</p>
+    </div>
+</footer>
+</body>
+</html>
